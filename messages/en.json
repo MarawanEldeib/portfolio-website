@@ -20,8 +20,10 @@
       "Security Engineer",
       "AI Engineer"
     ],
-    "workPermit": "No visa sponsorship needed",
-    "workPermitTooltip": "Based in Germany · No visa sponsorship needed",
+    "workPermit": "No sponsorship needed in Germany",
+    "workPermitTooltip": "Based in Germany · No visa sponsorship needed for jobs in Germany",
+    "flipHint": "Tap to flip ↻",
+    "location": "Germany",
     "cta": {
       "contact": "Contact Me",
       "viewCV": "View CV",
@@ -34,7 +36,7 @@
     "downloadCV": "Download CV",
     "viewCV": "View CV",
     "contactMe": "Contact Me",
-    "workPermit": "No visa sponsorship needed",
+    "workPermit": "No sponsorship needed in Germany",
     "location": "Location"
   },
   "projects": {

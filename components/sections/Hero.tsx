@@ -244,7 +244,7 @@ export default function Hero() {
                   <div className="px-5 py-3 flex items-center justify-between">
                     <div className="flex items-center gap-1 text-zinc-400">
                       <MapPin size={12} />
-                      <span className="text-[10px] sm:text-xs font-medium uppercase tracking-wider">Germany</span>
+                      <span className="text-[10px] sm:text-xs font-medium uppercase tracking-wider">{t('location')}</span>
                     </div>
                     {/* Real links, not aria-labelled spans: aria-label is ignored on a
                         generic span, and an agent or screen reader had no way to reach
@@ -275,7 +275,7 @@ export default function Hero() {
                   </div>
 
                   {/* Work Permit strip */}
-                  <div className="bg-green-50 border-t border-green-200 px-5 py-2 flex items-center justify-between gap-3 relative">
+                  <div className="bg-green-50 border-t border-green-200 px-5 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 relative">
                     <div className="flex items-center gap-2">
                       <div className="w-3 h-3 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className="w-2 h-2">
@@ -287,8 +287,8 @@ export default function Hero() {
                       </span>
                     </div>
                     {/* Flip hint on front */}
-                    <span className="text-[10px] font-bold text-green-700 uppercase tracking-wide whitespace-nowrap flex-shrink-0">
-                      Tap to flip ↻
+                    <span className="text-[10px] font-bold text-green-700 uppercase tracking-wide whitespace-nowrap flex-shrink-0 ml-auto">
+                      {t('flipHint')}
                     </span>
                   </div>
                 </div>

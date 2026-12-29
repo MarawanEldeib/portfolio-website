@@ -20,8 +20,10 @@
       "Security Engineer",
       "KI-Engineer"
     ],
-    "workPermit": "Kein Visum-Sponsoring nötig",
-    "workPermitTooltip": "Wohnhaft in Deutschland · Kein Visum-Sponsoring nötig",
+    "workPermit": "Kein Sponsoring in Deutschland nötig",
+    "workPermitTooltip": "Wohnhaft in Deutschland · Kein Visum-Sponsoring für Stellen in Deutschland nötig",
+    "flipHint": "Tippen zum Umdrehen ↻",
+    "location": "Deutschland",
     "cta": {
       "contact": "Kontakt aufnehmen",
       "viewCV": "Lebenslauf ansehen",
@@ -34,7 +36,7 @@
     "downloadCV": "Lebenslauf herunterladen",
     "viewCV": "Lebenslauf anzeigen",
     "contactMe": "Kontakt aufnehmen",
-    "workPermit": "Kein Visum-Sponsoring nötig",
+    "workPermit": "Kein Sponsoring in Deutschland nötig",
     "location": "Standort"
   },
   "projects": {
