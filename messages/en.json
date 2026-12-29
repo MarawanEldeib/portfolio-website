@@ -20,8 +20,10 @@
       "Security Engineer",
       "AI Engineer"
     ],
-    "workPermit": "Work Permit",
-    "workPermitTooltip": "Work authorisation: details on request",
+    "workPermit": "No sponsorship needed in Germany",
+    "workPermitTooltip": "Based in Germany · No visa sponsorship needed for jobs in Germany",
+    "flipHint": "Tap to flip ↻",
+    "location": "Germany",
     "cta": {
       "contact": "Contact Me",
       "viewCV": "View CV",
@@ -30,11 +32,11 @@
   },
   "about": {
     "title": "About Me",
-    "intro": "Software engineer and M.Sc. Information Technology student working on secure system design and LLM-based AI systems. Optimised NASA/DLR research software at the Institute of Space Systems, measured how LLM-integrated tools leak confidential data, and built and hardened a production full-stack platform. Currently writing my Master's thesis on GitOps-constrained agentic workflows (Oct 2026 to Mar 2027).",
+    "intro": "Software engineer and M.Sc. Information Technology student working on secure system design and LLM-based AI systems. Optimised NASA/DLR research software at the Institute of Space Systems, measured how LLM-integrated tools leak confidential data, and built and hardened a full-stack booking platform. Currently writing my Master's thesis on GitOps-constrained agentic workflows (Oct 2026 to Mar 2027).",
     "downloadCV": "Download CV",
     "viewCV": "View CV",
     "contactMe": "Contact Me",
-    "workPermit": "Work Permit",
+    "workPermit": "No sponsorship needed in Germany",
     "location": "Location"
   },
   "projects": {

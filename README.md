@@ -30,7 +30,7 @@ Modern portfolio website built with Next.js 15, TypeScript, and Tailwind CSS.
 ### Education
 
 - M.Sc. Information Technology (INFOTECH), Software Engineering specialisation, University of Stuttgart (Oct 2024 – Mar 2027, expected)
-- B.Eng. Computer Engineering — Multimedia University (Jul 2020 – Oct 2024)
+- B.Eng. (Hons.) Electronics Majoring in Computer — Multimedia University (Jul 2020 – Oct 2024)
 
 ### Projects
 

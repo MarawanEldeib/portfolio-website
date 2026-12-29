@@ -11,8 +11,8 @@ export const contentTranslations = {
       de: "M.Sc. Information Technology"
     },
     summary: {
-      en: "Software engineer and M.Sc. Information Technology student working on secure system design and LLM-based AI systems. Optimised NASA/DLR research software at the Institute of Space Systems, measured how LLM-integrated tools leak confidential data, and built and hardened a production full-stack platform. Currently writing my Master's thesis on GitOps-constrained agentic workflows (Oct 2026 to Mar 2027).",
-      de: "Softwareentwickler und M.Sc.-Student Information Technology mit Schwerpunkten in sicherem Systemdesign und LLM-basierten KI-Systemen. Optimierte NASA/DLR-Forschungssoftware am Institut für Raumfahrtsysteme, untersuchte, wie LLM-integrierte Werkzeuge vertrauliche Daten preisgeben, und entwickelte und härtete eine produktive Full-Stack-Plattform. Schreibe derzeit meine Masterarbeit zu GitOps-beschränkten agentischen Workflows (10/2026 bis 03/2027)."
+      en: "Software engineer and M.Sc. Information Technology student working on secure system design and LLM-based AI systems. Optimised NASA/DLR research software at the Institute of Space Systems, measured how LLM-integrated tools leak confidential data, and built and hardened a full-stack booking platform. Currently writing my Master's thesis on GitOps-constrained agentic workflows (Oct 2026 to Mar 2027).",
+      de: "Softwareentwickler und M.Sc.-Student Information Technology mit Schwerpunkten in sicherem Systemdesign und LLM-basierten KI-Systemen. Optimierte NASA/DLR-Forschungssoftware am Institut für Raumfahrtsysteme, untersuchte, wie LLM-integrierte Werkzeuge vertrauliche Daten preisgeben, und entwickelte und härtete eine Full-Stack-Buchungsplattform. Ich schreibe derzeit meine Masterarbeit zu GitOps-beschränkten agentischen Workflows (10/2026 bis 03/2027)."
     },
     current: {
       en: "Currently: HiWi at [ISW](https://www.isw.uni-stuttgart.de/) · Master's thesis with [HLRS](https://www.hlrs.de/)",
@@ -32,8 +32,8 @@ export const contentTranslations = {
         de: "Masterarbeit: A GitOps-Constrained Agentic Workflow for System Manipulation"
       },
       description: {
-        en: "Guardrails for AI agents on shared infrastructure: agents can change an HPC cluster only through reviewed pull requests, applied by a sandboxed GitOps pipeline with full audit trail and rollback; includes threat modelling and a security evaluation. Instead of giving LLM agents direct system access, agents work only through Git (branches, commits, pull requests), with code changes and HPC job submission controlled through MCP servers and gateways. A deterministic pipeline executes a change only after a human or a second AI agent approves it. A second target, such as Kubernetes, tests which guarantees transfer.",
-        de: "Leitplanken für KI-Agenten auf gemeinsam genutzter Infrastruktur: Agenten können einen HPC-Cluster nur über geprüfte Pull Requests verändern, die eine in einer Sandbox laufende GitOps-Pipeline mit vollständigem Audit-Trail und Rollback anwendet; inklusive Bedrohungsmodellierung und Sicherheitsevaluation. Statt LLM-Agenten direkten Systemzugriff zu geben, arbeiten die Agenten ausschließlich über Git (Branches, Commits, Pull Requests), wobei Codeänderungen und das Einreichen von HPC-Jobs über MCP-Server und -Gateways kontrolliert werden. Eine deterministische Pipeline führt eine Änderung erst aus, nachdem ein Mensch oder ein zweiter KI-Agent sie freigegeben hat. Ein zweites Zielsystem, etwa Kubernetes, prüft, welche Garantien sich übertragen lassen."
+        en: "Design and implementation phase; the threat model is complete. Guardrails for AI agents on shared infrastructure: agents can change an HPC cluster only through reviewed pull requests, applied by a sandboxed GitOps pipeline with full audit trail and rollback; includes threat modelling and a security evaluation. Instead of giving LLM agents direct system access, agents work only through Git (branches, commits, pull requests), with code changes and HPC job submission controlled through MCP servers and gateways. A deterministic pipeline executes a change only after a human or a second AI agent approves it. A second target, such as Kubernetes, tests which guarantees transfer.",
+        de: "Design- und Implementierungsphase; das Bedrohungsmodell ist abgeschlossen. Leitplanken für KI-Agenten auf gemeinsam genutzter Infrastruktur: Agenten können einen HPC-Cluster nur über geprüfte Pull Requests verändern, die eine in einer Sandbox laufende GitOps-Pipeline mit vollständigem Audit-Trail und Rollback anwendet; inklusive Bedrohungsmodellierung und Sicherheitsevaluation. Statt LLM-Agenten direkten Systemzugriff zu geben, arbeiten die Agenten ausschließlich über Git (Branches, Commits, Pull Requests), wobei Codeänderungen und das Einreichen von HPC-Jobs über MCP-Server und -Gateways kontrolliert werden. Eine deterministische Pipeline führt eine Änderung erst aus, nachdem ein Mensch oder ein zweiter KI-Agent sie freigegeben hat. Ein zweites Zielsystem, etwa Kubernetes, prüft, welche Garantien sich übertragen lassen."
       },
       course: {
         en: "Master's Thesis",
@@ -64,8 +64,8 @@ export const contentTranslations = {
         de: "Measuring Data Exposure in LLM-Integrated Productivity Tools"
       },
       description: {
-        en: "Measured what AI productivity tools send out from a confidential document without being asked, using an HTTPS interception proxy and planted canary identifiers, across writing-assistant extensions, Microsoft Word, Edge Copilot and desktop assistants. A paper with Prof. Dr. Marco Aiello is in preparation, targeting PoPETs 2027.",
-        de: "Gemessen, was KI-Produktivitätswerkzeuge ungefragt aus einem vertraulichen Dokument nach außen senden, mithilfe eines HTTPS-Interception-Proxys und platzierter Canary-Kennungen, über Schreibassistenz-Erweiterungen, Microsoft Word, Edge Copilot und Desktop-Assistenten hinweg. Ein Paper mit Prof. Dr. Marco Aiello ist in Vorbereitung, Ziel ist PoPETs 2027."
+        en: "Measured what AI productivity tools send out from a confidential document without being asked, using an HTTPS interception proxy and planted canary identifiers, across writing-assistant extensions, Microsoft Word, Edge Copilot and desktop assistants. A paper with Prof. Dr. Marco Aiello has been submitted to PoPETs 2027 and is under review.",
+        de: "Gemessen, was KI-Produktivitätswerkzeuge ungefragt aus einem vertraulichen Dokument nach außen senden, mithilfe eines HTTPS-Interception-Proxys und platzierter Canary-Kennungen, über Schreibassistenz-Erweiterungen, Microsoft Word, Edge Copilot und Desktop-Assistenten hinweg. Ein Paper mit Prof. Dr. Marco Aiello ist bei PoPETs 2027 eingereicht und befindet sich im Review."
       },
       course: {
         en: "Research Project",
@@ -76,13 +76,13 @@ export const contentTranslations = {
           "Canary-based, per-secret attribution of every transmitted fragment",
           "Controlled browser comparison against a no-extension baseline",
           "Host-level measurement across Office, Copilot and desktop clients",
-          "Paper in preparation, targeting PoPETs 2027"
+          "Paper submitted to PoPETs 2027, under review"
         ],
         de: [
           "Canary-basierte Zuordnung jedes übertragenen Fragments zum jeweiligen Geheimnis",
           "Kontrollierter Browser-Vergleich gegen eine Baseline ohne Erweiterung",
           "Messung auf Host-Ebene über Office-, Copilot- und Desktop-Clients",
-          "Paper in Vorbereitung, Ziel: PoPETs 2027"
+          "Paper bei PoPETs 2027 eingereicht, im Review"
         ]
       }
     },
@@ -93,7 +93,7 @@ export const contentTranslations = {
       },
       description: {
         en: "Deployed racket-sports booking platform with security built into every layer. Postgres row-level security isolates every tenant's data at the database rather than in application code, a strict Content Security Policy constrains what the browser will execute, MFA gates admin actions, an append-only audit log records privileged operations, and Stripe Connect webhooks are signature-verified before any payout is trusted. Self-audited the row-level security policies and closed a privilege-escalation gap.",
-        de: "Produktiv betriebene Buchungsplattform für Schlägersportarten, bei der Sicherheit in jede Schicht eingebaut ist. Postgres Row-Level Security isoliert die Daten jedes Mandanten in der Datenbank statt im Anwendungscode, eine strikte Content Security Policy begrenzt, was der Browser ausführt, MFA schützt Admin-Aktionen, ein Append-only-Audit-Log protokolliert privilegierte Operationen, und Stripe-Connect-Webhooks werden signaturgeprüft, bevor einer Auszahlung vertraut wird. Die RLS-Richtlinien selbst auditiert und eine Lücke zur Rechteausweitung geschlossen."
+        de: "Deployte Buchungsplattform für Schlägersportarten, bei der Sicherheit in jede Schicht eingebaut ist. Postgres Row-Level Security isoliert die Daten jedes Mandanten in der Datenbank statt im Anwendungscode, eine strikte Content Security Policy begrenzt, was der Browser ausführt, MFA schützt Admin-Aktionen, ein Append-only-Audit-Log protokolliert privilegierte Operationen, und Stripe-Connect-Webhooks werden signaturgeprüft, bevor einer Auszahlung vertraut wird. Die RLS-Richtlinien selbst auditiert und eine Lücke zur Rechteausweitung geschlossen."
       },
       course: {
         en: "Personal Project",
