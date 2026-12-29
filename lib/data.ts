@@ -14,7 +14,7 @@ export const personalInfo: PersonalInfo = {
   orcid: "https://orcid.org/0009-0008-5285-424X",
   location: "Stuttgart, Germany",
   image: "/images/Marawan.jpeg",
-  summary: "Software engineer and M.Sc. Information Technology student working on secure system design and LLM-based AI systems. Optimised NASA/DLR research software at the Institute of Space Systems, measured how LLM-integrated tools leak confidential data, and built and hardened a production full-stack platform. Currently writing my Master's thesis on GitOps-constrained agentic workflows (Oct 2026 to Mar 2027).",
+  summary: "Software engineer and M.Sc. Information Technology student working on secure system design and LLM-based AI systems. Optimised NASA/DLR research software at the Institute of Space Systems, measured how LLM-integrated tools leak confidential data, and built and hardened a full-stack booking platform. Currently writing my Master's thesis on GitOps-constrained agentic workflows (Oct 2026 to Mar 2027).",
   current: "Currently: HiWi at [ISW](https://www.isw.uni-stuttgart.de/) · Master's thesis with [HLRS](https://www.hlrs.de/)",
   workPermit: {
     hasPermit: true,
@@ -25,11 +25,11 @@ export const personalInfo: PersonalInfo = {
 export const skills = {
   cybersecurity: ["Web App Penetration Testing", "Burp Suite", "OWASP ZAP", "mitmproxy", "Wireshark", "Nmap", "SQLmap", "GDB", "OWASP Top 10", "Splunk", "IBM QRadar", "picoCTF", "HTTP/HTTPS", "TLS Interception", "Exploit Mitigation (ASLR, DEP, Stack Canaries)", "Binary Exploitation (self-study)"],
   languages: ["Python", "TypeScript", "JavaScript", "Java", "C/C++", "SQL", "PHP (fundamentals)", "HTML", "CSS", "Assembly"],
-  systems: ["Kali Linux", "Ubuntu", "Pop!_OS", "Windows", "Bash", "YAML", "Slurm (GPU jobs)"],
+  systems: ["Kali Linux", "Ubuntu", "Pop!_OS", "Windows", "Bash", "YAML"],
   webBackend: ["Next.js", "React", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "Redis", "SQLite", "Stripe Connect", "Socket.IO"],
   dataScience: ["PyTorch", "PyTorch Geometric", "Detectron2", "scikit-learn", "pandas", "NumPy", "LLMs", "Computer Vision", "Model Evaluation & Benchmarking"],
   // Hands-on tools first, then coursework
-  cloudDevOps: ["Docker", "Git", "GitHub Actions", "Playwright", "AWS", "Kubernetes", "Terraform", "Ansible"],
+  cloudDevOps: ["Docker", "Git", "GitHub Actions", "Playwright", "Slurm (GPU jobs)", "AWS", "Kubernetes", "Terraform"],
   frameworks: ["Spring Boot", "Flutter", "GraphQL", "PyQt6"],
   tools: ["REST APIs", "Insomnia", "tmux", "SSH", "Claude Code", "GitHub Copilot", "MCP", "memray"],
   projectManagement: ["Jira", "Confluence", "Agile/Scrum"],
@@ -46,9 +46,9 @@ const projectsData: Project[] = [
   {
     id: "master-thesis",
     title: "Master's Thesis: A GitOps-Constrained Agentic Workflow for System Manipulation",
-    description: "Guardrails for AI agents on shared infrastructure: agents can change an HPC cluster only through reviewed pull requests, applied by a sandboxed GitOps pipeline with full audit trail and rollback; includes threat modelling and a security evaluation. Instead of giving LLM agents direct system access, agents work only through Git (branches, commits, pull requests), with code changes and HPC job submission controlled through MCP servers and gateways. A deterministic pipeline executes a change only after a human or a second AI agent approves it. A second target, such as Kubernetes, tests which guarantees transfer.",
+    description: "Design and implementation phase; the threat model is complete. Guardrails for AI agents on shared infrastructure: agents can change an HPC cluster only through reviewed pull requests, applied by a sandboxed GitOps pipeline with full audit trail and rollback; includes threat modelling and a security evaluation. Instead of giving LLM agents direct system access, agents work only through Git (branches, commits, pull requests), with code changes and HPC job submission controlled through MCP servers and gateways. A deterministic pipeline executes a change only after a human or a second AI agent approves it. A second target, such as Kubernetes, tests which guarantees transfer.",
     image: "",
-    tech: ["Python", "Git/GitOps", "LLM Agents", "MCP", "HPC", "DevSecOps", "Kubernetes"],
+    tech: ["Python", "Git/GitOps", "LLM Agents", "MCP", "HPC", "DevSecOps"],
     github: "",
     video: undefined,
     status: "in-progress" as const,
@@ -87,7 +87,7 @@ const projectsData: Project[] = [
   {
     id: "new-4",
     title: "Measuring Data Exposure in LLM-Integrated Productivity Tools",
-    description: "Measured what AI productivity tools send out from a confidential document without being asked, using an HTTPS interception proxy and planted canary identifiers, across writing-assistant extensions, Microsoft Word, Edge Copilot and desktop assistants. A paper with Prof. Dr. Marco Aiello is in preparation, targeting PoPETs 2027.",
+    description: "Measured what AI productivity tools send out from a confidential document without being asked, using an HTTPS interception proxy and planted canary identifiers, across writing-assistant extensions, Microsoft Word, Edge Copilot and desktop assistants. A paper with Prof. Dr. Marco Aiello has been submitted to PoPETs 2027 and is under review.",
     image: "",
     tech: ["Python", "mitmproxy", "Network Analysis", "Privacy", "Security", "Canary tokens", "HTTPS interception"],
     github: "https://github.com/MarawanEldeib/privacy-analysis-research",
@@ -111,7 +111,7 @@ const projectsData: Project[] = [
       "Canary-based, per-secret attribution of every transmitted fragment",
       "Controlled browser comparison against a no-extension baseline",
       "Host-level measurement across Office, Copilot and desktop clients",
-      "Paper in preparation, targeting PoPETs 2027"
+      "Paper submitted to PoPETs 2027, under review"
     ],
   },
   {
@@ -387,7 +387,7 @@ const timelineData: TimelineItem[] = [
     endDate: null,
     dateString: "Oct 2024 - March 2027 (Expected)",
     description: "Specialisation: Software Engineering · Master's thesis: A GitOps-Constrained Agentic Workflow for System Manipulation (Oct 2026 – Mar 2027)",
-    skills: ["Distributed Systems", "Service Management & Cloud Computing", "Operating Systems", "Deep Learning Lab", "Embedded Systems Programming", "Research Project"],
+    skills: ["Distributed Systems", "Service Management & Cloud Computing", "Operating Systems", "INFOTECH Labs (Deep Learning Lab)", "Hardware Platforms and Programming of Embedded Systems", "Research Project Information Technology"],
     achievements: [],
     certificateUrl: "/certificates/Enrollment_2026W.pdf",
     // transcriptUrl: "/certificates/Master_Transcript.pdf", // Uncomment to show transcript button

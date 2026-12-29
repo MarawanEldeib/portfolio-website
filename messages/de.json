@@ -20,8 +20,8 @@
       "Security Engineer",
       "KI-Engineer"
     ],
-    "workPermit": "Arbeitserlaubnis",
-    "workPermitTooltip": "Arbeitserlaubnis: Details auf Anfrage",
+    "workPermit": "Kein Visum-Sponsoring nötig",
+    "workPermitTooltip": "Wohnhaft in Deutschland · Kein Visum-Sponsoring nötig",
     "cta": {
       "contact": "Kontakt aufnehmen",
       "viewCV": "Lebenslauf ansehen",
@@ -30,11 +30,11 @@
   },
   "about": {
     "title": "Über mich",
-    "intro": "Softwareentwickler und M.Sc.-Student Information Technology mit Schwerpunkten in sicherem Systemdesign und LLM-basierten KI-Systemen. Optimierte NASA/DLR-Forschungssoftware am Institut für Raumfahrtsysteme, untersuchte, wie LLM-integrierte Werkzeuge vertrauliche Daten preisgeben, und entwickelte und härtete eine produktive Full-Stack-Plattform. Schreibe derzeit meine Masterarbeit zu GitOps-beschränkten agentischen Workflows (10/2026 bis 03/2027).",
+    "intro": "Softwareentwickler und M.Sc.-Student Information Technology mit Schwerpunkten in sicherem Systemdesign und LLM-basierten KI-Systemen. Optimierte NASA/DLR-Forschungssoftware am Institut für Raumfahrtsysteme, untersuchte, wie LLM-integrierte Werkzeuge vertrauliche Daten preisgeben, und entwickelte und härtete eine Full-Stack-Buchungsplattform. Ich schreibe derzeit meine Masterarbeit zu GitOps-beschränkten agentischen Workflows (10/2026 bis 03/2027).",
     "downloadCV": "Lebenslauf herunterladen",
     "viewCV": "Lebenslauf anzeigen",
     "contactMe": "Kontakt aufnehmen",
-    "workPermit": "Arbeitserlaubnis",
+    "workPermit": "Kein Visum-Sponsoring nötig",
     "location": "Standort"
   },
   "projects": {
